@@ -28,4 +28,6 @@ Python 3.10+ with no dependencies. Output JSON keeps Decimal values as strings; 
 python -m unittest -v
 ```
 
+Fixtures are synthetic. No network calls or order placement; not investment, legal or tax advice.
+
 [MIT License](LICENSE).
