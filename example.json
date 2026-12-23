@@ -1,0 +1,30 @@
+{
+  "transactions": [
+    {
+      "id": "b1",
+      "asset": "ABC",
+      "date": "2026-01-01",
+      "side": "buy",
+      "quantity": "10",
+      "price": "100",
+      "fee": "5"
+    },
+    {
+      "id": "b2",
+      "asset": "ABC",
+      "date": "2026-02-01",
+      "side": "buy",
+      "quantity": "5",
+      "price": "120"
+    },
+    {
+      "id": "s1",
+      "asset": "ABC",
+      "date": "2026-03-01",
+      "side": "sell",
+      "quantity": "12",
+      "price": "130",
+      "fee": "3"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "open_lots": [
+    {
+      "acquired": "2026-02-01",
+      "asset": "ABC",
+      "basis": "360",
+      "id": "b2",
+      "quantity": "3"
+    }
+  ],
+  "realized": [
+    {
+      "acquired": "2026-01-01",
+      "asset": "ABC",
+      "basis": "1005",
+      "buy_id": "b1",
+      "net_proceeds": "1297.5",
+      "quantity": "10",
+      "realized_gain": "292.5",
+      "sell_date": "2026-03-01",
+      "sell_id": "s1"
+    },
+    {
+      "acquired": "2026-02-01",
+      "asset": "ABC",
+      "basis": "240",
+      "buy_id": "b2",
+      "net_proceeds": "259.5",
+      "quantity": "2",
+      "realized_gain": "19.5",
+      "sell_date": "2026-03-01",
+      "sell_id": "s1"
+    }
+  ],
+  "total_realized_gain": "312.0"
+}
